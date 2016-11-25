@@ -15,6 +15,7 @@ Titles:
 - Instantiate the injection class without taking as constructor parameter
 - handling request body
 - Intercept and log every request with action composition
+- Caching web requests
 - Cache web requests using custom caching
 - Cache request custom cache redis manager class
 
