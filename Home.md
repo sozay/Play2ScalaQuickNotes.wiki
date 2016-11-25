@@ -16,7 +16,7 @@ Titles:
 - handling request body
 - Intercept and log every request with action composition
 - Caching web requests
-- Cache web requests using custom caching
+- Custom caching with redis
 - Cache request custom cache redis manager class
 
 
